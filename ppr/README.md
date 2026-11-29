@@ -33,7 +33,7 @@
 | Validation | 11,290 |
 | Test | 11,477 |
 
-입력 데이터와 개별 추천 결과 파일은 저장소에 포함하지 않는다.
+입력 데이터와 추천 점수 파일(`scores.csv`)은 저장소에 포함하지 않는다.
 
 ## 실행 방법
 
@@ -90,7 +90,7 @@ python ppr/run_ppr.py \
 
 ## 결과 파일
 
-저장소의 `results/`에는 기존 최종 실행의 요약을 모았다.
+저장소의 `results/`에는 기존 최종 실행의 요약과 질병별 평가 점수(`per_disease.csv`)를 모았다.
 
 - `validation_comparison.csv` — Validation 설정별 성능
 - `selected_config.json` — 최종 선택 설정
