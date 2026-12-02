@@ -8,6 +8,8 @@
 - ppr/: final common-evaluation PPR code and recorded results; see [ppr/README.md](ppr/README.md).
 - svd/: normalized SVD runner.
 
+Report auxiliary experiments and figure reproduction: [Louvain](louvain/AUXILIARY.md) and [SVD](svd/AUXILIARY.md).
+
 ## Reproducing the shared split and Louvain/SVD results
 
 Use the team's processed OptimusKG v3.2 inputs. The [source dataset](https://doi.org/10.7910/DVN/IYNGEV)

@@ -1,0 +1,111 @@
+{
+  "communities": 447,
+  "retention": {
+    "10": {
+      "queries": 1427,
+      "retained": 11188,
+      "available": 14263,
+      "macro": 0.7845129642606867
+    },
+    "30": {
+      "queries": 1427,
+      "retained": 29888,
+      "available": 42342,
+      "macro": 0.7042697217366678
+    },
+    "50": {
+      "queries": 1427,
+      "retained": 44401,
+      "available": 69631,
+      "macro": 0.635045676847161
+    }
+  },
+  "metrics": {
+    "within_community": {
+      "stage": "test",
+      "fit": "trainval",
+      "evaluation_diseases": 1661,
+      "candidate_drugs": 9065,
+      "positive_pairs": 11477,
+      "positives_outside_candidates": 933,
+      "diseases_with_any_recommendation": 1427,
+      "ignored_score_rows": 0,
+      "runtime_seconds": null,
+      "query_coverage": 0.8591210114388922,
+      "recall@10": 0.17099051313537028,
+      "ndcg@10": 0.16723143541534,
+      "catalog_coverage@10": 0.22393822393822393,
+      "recall@50": 0.3136074556060933,
+      "ndcg@50": 0.1986974273428886,
+      "catalog_coverage@50": 0.47766133480419193,
+      "recall@100": 0.38694123996086965,
+      "ndcg@100": 0.2169818336467957,
+      "catalog_coverage@100": 0.6168781025923883
+    },
+    "all_positive_neighbors": {
+      "stage": "test",
+      "fit": "trainval",
+      "evaluation_diseases": 1661,
+      "candidate_drugs": 9065,
+      "positive_pairs": 11477,
+      "positives_outside_candidates": 933,
+      "diseases_with_any_recommendation": 1427,
+      "ignored_score_rows": 0,
+      "runtime_seconds": null,
+      "query_coverage": 0.8591210114388922,
+      "recall@10": 0.1799515418541355,
+      "ndcg@10": 0.17465367190369063,
+      "catalog_coverage@10": 0.19580805295091008,
+      "recall@50": 0.32761554701347256,
+      "ndcg@50": 0.20827786357403233,
+      "catalog_coverage@50": 0.4490899062327634,
+      "recall@100": 0.41018141267966,
+      "ndcg@100": 0.22873162378930542,
+      "catalog_coverage@100": 0.6018753447324876
+    }
+  },
+  "by_gene_count": [
+    {
+      "variant": "within_community",
+      "genes": "0-0",
+      "n": 234,
+      "with_recommendations": 0,
+      "recall@10": 0.0
+    },
+    {
+      "variant": "within_community",
+      "genes": "1-10",
+      "n": 574,
+      "with_recommendations": 574,
+      "recall@10": 0.22056330166148105
+    },
+    {
+      "variant": "within_community",
+      "genes": "11-inf",
+      "n": 853,
+      "with_recommendations": 853,
+      "recall@10": 0.184539164319062
+    },
+    {
+      "variant": "all_positive_neighbors",
+      "genes": "0-0",
+      "n": 234,
+      "with_recommendations": 0,
+      "recall@10": 0.0
+    },
+    {
+      "variant": "all_positive_neighbors",
+      "genes": "1-10",
+      "n": 574,
+      "with_recommendations": 574,
+      "recall@10": 0.240778187177914
+    },
+    {
+      "variant": "all_positive_neighbors",
+      "genes": "11-inf",
+      "n": 853,
+      "with_recommendations": 853,
+      "recall@10": 0.1883855000933135
+    }
+  ]
+}
