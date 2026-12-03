@@ -13,7 +13,7 @@
 
 ```sh
 python -m pip install -r figures/requirements.txt
-python louvain/plot_auxiliary.py --output outputs/louvain-figures
+python figures/plot_louvain_auxiliary.py --output outputs/louvain-figures
 ```
 
 ## 실험 재실행
@@ -24,5 +24,5 @@ python louvain/plot_auxiliary.py --output outputs/louvain-figures
 python -m pip install -r louvain/requirements.txt
 python louvain/run_hierarchy_ablation.py --split-dir outputs/splits --processed data --output outputs/louvain-hierarchy
 python louvain/compare_louvain_boundary.py --split-dir outputs/splits --processed data --output outputs/louvain-boundary
-python louvain/plot_auxiliary.py --hierarchy outputs/louvain-hierarchy/hierarchy_validation.json --boundary outputs/louvain-boundary/boundary_comparison.json --output outputs/louvain-figures
+python figures/plot_louvain_auxiliary.py --hierarchy outputs/louvain-hierarchy/hierarchy_validation.json --boundary outputs/louvain-boundary/boundary_comparison.json --output outputs/louvain-figures
 ```
