@@ -39,7 +39,7 @@ SVD와 관계 가중 PPR의 Recall@10 차이는 통계적으로 뚜렷하지 않
 - `louvain/`: Louvain 실행 코드, 군집 경계 분석
 - `ppr/`: PPR 실행 코드와 공통 평가 결과
 - `svd/`: 정규화 SVD 실행 코드
-- `figures/`: 보고서 그림 1~3 재현 코드
+- `figures/`: 보고서 그림 1~5 재현 코드
 
 ## Environment/setup
 
@@ -172,7 +172,7 @@ python figures/plot_sensitivity.py --input ppr/results/validation_comparison.csv
 - 위 예시 경로는 새로 실행한 로컬 결과 기준입니다. 저장소의 ppr/results/test/에는 PPR 요약과 질병별 파일이 방법별 이름으로 함께 들어 있으므로, 비교할 때는 짝이 되는 파일을 각각 summary.json, per_disease.csv라는 이름으로 폴더에 모아 사용합니다.
 - 그림 1은 충돌 제거 전 원본 적응증 58,174쌍의 분포입니다. 그림 3은 검증 데이터에서 PPR 설정에 따라 NDCG@10이 어떻게 달라지는지 보여 줍니다.
 - 그림 4는 CBF 설정별 검증 성능과 대응 부트스트랩 신뢰구간입니다. [설정별 점수](cbf/results/validation_comparison.csv)와 [신뢰구간](cbf/results/validation_paired_bootstrap.json)에서 두 패널의 수치를 확인할 수 있습니다.
-- 그림 5는 Louvain 군집 경계 비교입니다. 저장소 최상위에서 `python louvain/plot_auxiliary.py --output outputs/louvain-figures`를 실행하면 저장된 집계값으로 그림을 생성합니다. [Louvain 보조실험 안내](louvain/AUXILIARY.md)
+- 그림 5는 Louvain 군집 경계 비교입니다. 저장소 최상위에서 `python figures/plot_louvain_auxiliary.py --output outputs/louvain-figures`를 실행하면 저장된 집계값으로 그림을 생성합니다. [Louvain 보조실험 안내](louvain/AUXILIARY.md)
 - 보고서 5.4절의 SVD 보조실험은 rank 300과 1,227을 비교합니다. 에너지 보존율은 39.27%에서 90.01%로 높아졌고 검증 Recall@10은 24.76%에서 13.84%로 낮아졌습니다. [실험 코드와 재현 절차](svd/AUXILIARY.md)
 
 ## References and external code
