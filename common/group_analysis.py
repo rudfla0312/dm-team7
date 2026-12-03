@@ -8,7 +8,7 @@ python common/group_analysis.py \
   --split outputs/splits/team_split.csv \
   --disease-gene outputs/features/disease_gene.csv \
   --method "Weighted PPR=outputs/ppr/test/weighted_alpha_0.65_budget_0.95/evaluation" \
-  --method "SVD=outputs/svd/test" \
+  --method "SVD=outputs/svd/svd_test_rank300" \
   --output-dir outputs/group_analysis
 """
 import argparse
