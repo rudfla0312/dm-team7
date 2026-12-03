@@ -1,17 +1,15 @@
 """Rebuild the Louvain report figures from aggregate results."""
 import argparse
 import json
-import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent / "figures"))
 from auxiliary_style import bars, column, layout, lines, pct, save, METRICS
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    results = HERE / "results" / "auxiliary"
+    results = HERE.parent / "louvain" / "results" / "auxiliary"
     parser.add_argument("--hierarchy", type=Path, default=results / "hierarchy_validation.json")
     parser.add_argument("--boundary", type=Path, default=results / "boundary_test.json")
     parser.add_argument("--output", type=Path, required=True)
