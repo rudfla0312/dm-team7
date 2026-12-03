@@ -164,11 +164,12 @@ python common/group_analysis.py \
   --method "CBF=outputs/cbf/test" \
   --output-dir outputs/group_analysis
 
-# 그림 1~3
+# 그림 1~4
 mkdir -p outputs/figures
 python figures/plot_data_distribution.py --indications data/indication.csv --output outputs/figures/data_distribution.png
 python figures/plot_pipeline.py --output outputs/figures/pipeline.png
 python figures/plot_sensitivity.py --input ppr/results/validation_comparison.csv --output outputs/figures/ppr_sensitivity.png
+python figures/plot_cbf_sensitivity.py --results-dir cbf/results --output outputs/figures/cbf_sensitivity.png
 ```
 
 - 위 예시 경로는 새로 실행한 로컬 결과 기준입니다. 저장소의 ppr/results/test/에는 PPR 요약과 질병별 파일이 방법별 이름으로 함께 들어 있으므로, 비교할 때는 짝이 되는 파일을 각각 summary.json, per_disease.csv라는 이름으로 폴더에 모아 사용합니다.
