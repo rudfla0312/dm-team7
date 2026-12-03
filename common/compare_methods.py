@@ -7,10 +7,10 @@ Example:
 python common/compare_methods.py \
   --popularity outputs/ppr/test/popularity/evaluation \
   --cbf outputs/cbf/test \
-  --louvain outputs/louvain/test \
+  --louvain outputs/louvain/louvain_test_idf_cosine_k30_r1.0_p2 \
   --basic-ppr outputs/ppr/test/basic_alpha_0.65/evaluation \
   --weighted-ppr outputs/ppr/test/weighted_alpha_0.65_budget_0.95/evaluation \
-  --svd outputs/svd/test \
+  --svd outputs/svd/svd_test_rank300 \
   --disease-gene outputs/features/disease_gene.csv \
   --output-dir outputs/final_comparison
 """
