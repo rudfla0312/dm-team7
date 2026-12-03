@@ -122,6 +122,8 @@ python louvain/compare_louvain_boundary.py --split-dir outputs/splits --processe
 
 - PPR: [실행 안내](ppr/README.md) (ppr/prepare_inputs.py, ppr/run_ppr.py)
 - CBF: [실행 안내](cbf/README.md) (cbf/prepare_inputs.py, cbf/run_cbf.py, 단위 테스트 파일 2개)
+- Louvain: [실행 코드](louvain/run_louvain.py) · [보조실험 안내](louvain/AUXILIARY.md)
+- SVD: [실행 코드](svd/run_svd.py) · [보조실험 안내](svd/AUXILIARY.md)
 
 검증 단계에서는 학습 데이터만 사용해 모델을 훈련하고, 검증 성능을 기준으로 설정을 골랐습니다. 이어서 학습 데이터와 검증 데이터를 합쳐 같은 설정으로 다시 학습한 뒤, 테스트 데이터에서 한 번만 평가했습니다.
 
