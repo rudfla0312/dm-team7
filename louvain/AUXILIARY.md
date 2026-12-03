@@ -18,11 +18,11 @@ python figures/plot_louvain_auxiliary.py --output outputs/louvain-figures
 
 ## 실험 재실행
 
-공통 분할을 `outputs/splits/`에, `disease_gene_t03.csv`를 `data/`에 준비한다. Validation은 Train으로 학습한다. Test의 두 변형은 Train + Validation을 공통으로 사용한다. 결과 폴더에는 집계와 로컬 확인용 점수 파일이 저장된다.
+루트 README의 입력 준비 단계를 따라 공통 분할을 `outputs/splits/`에, `evidence_score` 열이 있는 `disease_gene_t03.csv`를 `outputs/louvain_input/`에 준비한다. Validation은 Train으로 학습한다. Test의 두 변형은 Train + Validation을 공통으로 사용한다. 결과 폴더에는 집계와 로컬 확인용 점수 파일이 저장된다.
 
 ```sh
 python -m pip install -r louvain/requirements.txt
-python louvain/run_hierarchy_ablation.py --split-dir outputs/splits --processed data --output outputs/louvain-hierarchy
-python louvain/compare_louvain_boundary.py --split-dir outputs/splits --processed data --output outputs/louvain-boundary
+python louvain/run_hierarchy_ablation.py --split-dir outputs/splits --processed outputs/louvain_input --output outputs/louvain-hierarchy
+python louvain/compare_louvain_boundary.py --split-dir outputs/splits --processed outputs/louvain_input --output outputs/louvain-boundary
 python figures/plot_louvain_auxiliary.py --hierarchy outputs/louvain-hierarchy/hierarchy_validation.json --boundary outputs/louvain-boundary/boundary_comparison.json --output outputs/louvain-figures
 ```
